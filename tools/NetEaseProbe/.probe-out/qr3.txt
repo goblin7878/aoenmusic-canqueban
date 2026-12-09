@@ -1,0 +1,6 @@
+[Muonium][NetEase][INFO] 已捕获会话 cookie，变更字段=1 总字段数=1
+[Muonium][NetEase][INFO] 二维码已生成 key=8755843c-434b-4ef7-8f2e-e891c5d628c9 pngBytes=571
+QR: key=8755843c-434b-4ef7-8f2e-e891c5d628c9
+QR: contentUrl=https://music.163.com/login?codekey=8755843c-434b-4ef7-8f2e-e891c5d628c9
+QR: png=F:\SteamLibrary\steamapps\common\PEAK\MuoniumPlayer-multiversion-main\peak\tools\NetEaseProbe\bin\Debug\net10.0\netease-qr.png bytes=571
+POLL: kind=Waiting message=等待扫码 displayName=-

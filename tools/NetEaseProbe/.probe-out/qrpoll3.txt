@@ -1,0 +1,5 @@
+QRPOLL key=8755843c-434b-4ef7-8f2e-e891c5d628c9 times=2 interval=2s
+[Muonium][NetEase][INFO] 已捕获会话 cookie，变更字段=1 总字段数=1
+  #1 code=801 retryable=false kind=Waiting message=等待扫码 displayName=-
+  #2 code=801 retryable=false kind=Waiting message=等待扫码 displayName=-
+QRPOLL done retryableRounds=0

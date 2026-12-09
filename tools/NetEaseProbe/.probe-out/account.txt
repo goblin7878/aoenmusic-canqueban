@@ -1,0 +1,6 @@
+[Muonium][NetEase][INFO] 已捕获会话 cookie，变更字段=1 总字段数=1
+[Muonium][NetEase][WARN] 账号自检：未登录 code=200 account=null
+ACCOUNT LoggedIn=false
+ACCOUNT UserId=0
+ACCOUNT Nickname=-
+ACCOUNT Message=未登录，cookie 无效或已过期（code=200）
